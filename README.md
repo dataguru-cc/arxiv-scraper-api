@@ -68,53 +68,60 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "arxiv_id": "1234567890",
-  "version": "string",
-  "latest_version": "string",
-  "title": "string",
-  "abstract": "string",
+  "arxiv_id": "hep-th/9711200",
+  "version": "v3",
+  "latest_version": "v3",
+  "title": "The Large N Limit of Superconformal Field Theories and Supergravity",
+  "abstract": "We show that the large $N$ limit of certain conformal field theories in various dimensions include in their Hilbert space a sector describing supergravity on the product of Anti-deSitter spacetimes, spheres and other compact manifolds. This is shown by taking some branes in the full M/string theory and then taking a low energy limit where the field theory on the brane decouples from the bulk. We…",
   "authors": [
     {
-      "name": "string",
-      "affiliations": [
-        "string"
-      ]
+      "name": "Juan M. Maldacena",
+      "affiliations": []
     }
   ],
-  "submitter": "string",
-  "published": "string",
-  "updated": "string",
-  "primary_category": "string",
+  "submitter": "Juan Maldacena",
+  "published": "1997-11-27T23:53:13Z",
+  "updated": "1998-01-22T15:42:41Z",
+  "primary_category": "hep-th",
   "categories": [
-    "string"
+    "hep-th"
   ],
   "subjects": [
     {
-      "name": "string",
-      "code": "string"
+      "name": "High Energy Physics - Theory",
+      "code": "hep-th"
     }
   ],
-  "comment": "string",
-  "journal_ref": "string",
-  "report_number": "string",
-  "msc_class": "string",
-  "acm_class": "string",
-  "doi": "string",
-  "doi_url": "https://example.com/...",
-  "arxiv_doi": "string",
-  "license": "string",
+  "comment": "20 pages, harvmac, v2: section on AdS_2 corrected, references added, v3: More references and a sign in eqns 2.8 and 2.9 corrected",
+  "journal_ref": "Adv.Theor.Math.Phys.2:231-252,1998",
+  "report_number": "HUTP-98/A097",
+  "msc_class": "",
+  "acm_class": "",
+  "doi": "10.1023/A:1026654312961",
+  "doi_url": "https://doi.org/10.1023/A:1026654312961",
+  "arxiv_doi": "10.48550/arXiv.hep-th/9711200",
+  "license": "http://arxiv.org/licenses/assumed-1991-2003/",
   "versions": [
     {
-      "version": "string",
-      "date": "2026-01-01T12:00:00Z",
-      "size": "string"
+      "version": "v1",
+      "date": "1997-11-27T23:53:13Z",
+      "size": "22 KB"
+    },
+    {
+      "version": "v2",
+      "date": "1997-12-08T18:59:11Z",
+      "size": "23 KB"
+    },
+    {
+      "version": "v3",
+      "date": "1998-01-22T15:42:41Z",
+      "size": "23 KB"
     }
   ],
-  "url": "https://example.com/...",
-  "pdf_url": "https://example.com/...",
-  "html_url": "https://example.com/...",
-  "source_url": "https://example.com/...",
-  "error": "string",
+  "url": "https://arxiv.org/abs/hep-th/9711200",
+  "pdf_url": "https://arxiv.org/pdf/hep-th/9711200",
+  "html_url": "",
+  "source_url": "https://arxiv.org/src/hep-th/9711200",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -161,37 +168,91 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "search_query": "string",
-  "category": "string",
+  "query": "graph neural networks",
+  "search_query": "(all:graph AND all:neural AND all:networks) AND cat:cs.LG",
+  "category": "cs.LG",
   "sort": "relevance",
-  "page": 0,
-  "total_results": 0,
-  "returned_results": 0,
+  "page": 1,
+  "total_results": 12348,
+  "returned_results": 20,
   "results": [
     {
-      "arxiv_id": "1234567890",
-      "version": "string",
-      "title": "string",
-      "abstract": "string",
+      "arxiv_id": "2206.13211",
+      "version": "v2",
+      "title": "Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set",
+      "abstract": "The recent work ``Combinatorial Optimization with Physics-Inspired Graph Neural Networks'' [Nat Mach Intell 4 (2022) 367] introduces a physics-inspired unsupervised Graph Neural Network (GNN) to solve combinatorial optimization problems on sparse graphs. To test the performances of these GNNs, the authors of the work show numerical results for two fundamental problems: maximum cut and maximum…",
       "authors": [
-        "string"
+        "Maria Chiara Angelini",
+        "Federico Ricci-Tersenghi"
       ],
-      "published": "string",
-      "updated": "string",
-      "primary_category": "string",
+      "published": "2022-06-27T11:54:01Z",
+      "updated": "2023-01-02T21:41:14Z",
+      "primary_category": "cs.LG",
       "categories": [
-        "string"
+        "cs.LG",
+        "cond-mat.dis-nn",
+        "cs.AI",
+        "math.OC"
       ],
-      "comment": "string",
-      "journal_ref": "string",
-      "doi": "string",
-      "doi_url": "https://example.com/...",
-      "url": "https://example.com/...",
-      "pdf_url": "https://example.com/..."
+      "comment": "Comment to \"Combinatorial Optimization with Physics-Inspired Graph Neural Networks'' [Nat Mach Intell 4 (2022) 367] https://www.nature.com/articles/s42256-022-00468-6",
+      "journal_ref": "Nature Machine Intelligence (2022)",
+      "doi": "10.1038/s42256-022-00589-y",
+      "doi_url": "https://doi.org/10.1038/s42256-022-00589-y",
+      "url": "https://arxiv.org/abs/2206.13211",
+      "pdf_url": "https://arxiv.org/pdf/2206.13211v2"
+    },
+    {
+      "arxiv_id": "2008.12578",
+      "version": "v2",
+      "title": "Graph Convolutional Neural Networks with Node Transition Probability-based Message Passing and DropNode Regularization",
+      "abstract": "Graph convolutional neural networks (GCNNs) have received much attention recently, owing to their capability in handling graph-structured data. Among the existing GCNNs, many methods can be viewed as instances of a neural message passing motif; features of nodes are passed around their neighbors, aggregated and transformed to produce better nodes' representations. Nevertheless, these methods…",
+      "authors": [
+        "Tien Huu Do",
+        "Duc Minh Nguyen",
+        "Giannis Bekoulis",
+        "Adrian Munteanu",
+        "Nikos Deligiannis"
+      ],
+      "published": "2020-08-28T10:51:03Z",
+      "updated": "2021-03-18T13:48:49Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "comment": "Expert Systems with Applications, graph-based deep learning, graph neural networks, document classification",
+      "journal_ref": "Expert Systems with Applications, 174 (2021), Elsevier",
+      "doi": "10.1016/j.eswa.2021.114711",
+      "doi_url": "https://doi.org/10.1016/j.eswa.2021.114711",
+      "url": "https://arxiv.org/abs/2008.12578",
+      "pdf_url": "https://arxiv.org/pdf/2008.12578v2"
+    },
+    {
+      "arxiv_id": "2012.01380",
+      "version": "v3",
+      "title": "Deep Graph Neural Networks with Shallow Subgraph Samplers",
+      "abstract": "While Graph Neural Networks (GNNs) are powerful models for learning representations on graphs, most state-of-the-art models do not have significant accuracy gain beyond two to three layers. Deep GNNs fundamentally need to address: 1). expressivity challenge due to oversmoothing, and 2). computation challenge due to neighborhood explosion. We propose a simple \"deep GNN, shallow sampler\" design…",
+      "authors": [
+        "Hanqing Zeng",
+        "Muhan Zhang",
+        "Yinglong Xia",
+        "Ajitesh Srivastava",
+        "Andrey Malevich"
+      ],
+      "published": "2020-12-02T18:23:48Z",
+      "updated": "2022-03-23T05:52:16Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "The complete version of this paper is accepted to NeurIPS 2021, available on arXiv under the new title \"Decoupling the depth and scope of graph neural networks\" (arXiv:2201.07858). This version, \"Deep graph neural networks with shallow subgraph samplers\", is a short version and we withdraw it to avoid confusion. Please always refer to arXiv:2201.07858",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2012.01380",
+      "pdf_url": "https://arxiv.org/pdf/2012.01380v3"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
