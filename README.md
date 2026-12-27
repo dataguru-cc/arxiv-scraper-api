@@ -45,7 +45,7 @@ Get an arXiv paper's full record, including abstract, authors, subjects, submiss
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/arxiv/papers/details`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/arxiv-paper-details/
 - Documentation: https://dataguru.cc/documentation/arxiv-paper-details/
 
@@ -141,7 +141,7 @@ Search arXiv by keyword and get matching preprints with titles, authors, abstrac
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/arxiv/papers/search`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/arxiv-paper-search/
 - Documentation: https://dataguru.cc/documentation/arxiv-paper-search/
 
